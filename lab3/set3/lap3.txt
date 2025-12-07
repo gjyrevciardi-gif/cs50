@@ -1,0 +1,6 @@
+sort1 perdor Bubble sort
+Si e dime  Koha e ekzekutimit eshte dukshëm me e ulet kur skedari eshte tashme i renditur  Kjo tregon se algoritmi eshte me efikas per lista te renditura gje qe eshte karakteristike e bubble sort pasi ai ndalon heret kur nuk ka me shkembime
+sort2 perdor Merge sort
+Si e dime  Jep rezultate te qendrueshme dhe mesatarisht eshte me i shpejti ne te gjitha skedaret  Kjo perputhet me kompleksitetin On log n te merge sort qe eshte efikas dhe stabil pavaresisht renditjes fillestare te te dhenave
+sort3 perdor Selection sort
+Si e dime  Ka kohen me te ngadalte te ekzekutimit por eshte e qendrueshme per te gjitha skedaret pasi selection sort gjithmone ben te njejtin numer krahasimesh dhe shkembimesh pa marre parasysh nese lista eshte e renditur apo jo

@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Stock Quote
+{% endblock %}
+
+{% block main %}
+    <h1>Stock Quote</h1>
+
+    {% if quote %}
+        <div>
+            <h3>{{ quote['name'] }} ({{ quote['symbol'] }})</h3>
+            <p>Price: {{ quote['price']|usd }}</p>
+        </div>
+    {% else %}
+        <p class="text-danger">No quote found. Please try again.</p>
+    {% endif %}
+
+    <div>
+        <a href="{{ url_for('quote') }}">Look up another stock</a>
+    </div>
+{% endblock %}
