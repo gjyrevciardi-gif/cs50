@@ -1,0 +1,22 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #e3f2fd;
+    padding: 40px;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#weatherDisplay, #coordsWeatherDisplay {
+    margin-top: 20px;
+    font-size: 18px;
+}
